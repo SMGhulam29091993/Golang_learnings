@@ -30,7 +30,7 @@ func main() {
 	// }
 
 	//type switch
-
+	
 	whoAmI := func(i interface{}) {
 		switch t := i.(type){
 		case int:
